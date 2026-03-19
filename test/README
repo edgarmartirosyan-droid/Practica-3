@@ -1,0 +1,18 @@
+# Práctica 3: Servidor Web con ESP32 - WiFi y Bluetooth
+
+## 📋 Descripción del Proyecto
+Este proyecto implementa un servidor web en un ESP32 que muestra una página HTML con JavaScript interactivo. Al hacer clic en un botón, la página muestra la fecha y hora actual del dispositivo cliente.
+
+## 🎯 Objetivos
+- Configurar el ESP32 en modo Station (STA) para conectarse a una red WiFi
+- Implementar un servidor web básico
+- Servir contenido HTML con JavaScript interactivo
+- Comprender la interacción entre el ESP32 y un navegador web
+
+## 🛠️ Materiales Necesarios
+- Placa ESP32 (cualquier modelo)
+- Cable USB para programación
+- Computadora con Visual Studio Code y PlatformIO instalado
+- Red WiFi disponible
+
+## 📁 Estructura del Proyecto
